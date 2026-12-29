@@ -8,7 +8,6 @@ import {
   getBestChessMove,
   type ChessDifficulty,
 } from "@/lib/engines/chess/ai";
-// @ts-expect-error CSS is handled by the app bundler; TypeScript has no CSS module declaration.
 import "./ChessBoard.css";
 
 type ChessBoardProps = {

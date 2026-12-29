@@ -38,7 +38,7 @@ a{color:inherit;text-decoration:none}
 .floating-star{position:absolute;color:#fff;font-size:34px;text-shadow:0 2px 8px #b49ab9}
 .star-one{top:18%;left:28%}.star-two{top:52%;right:19%;font-size:27px}
 .art-label{position:absolute;bottom:23px;left:50%;transform:translateX(-50%);font-size:9px;letter-spacing:3px;color:#fff;font-weight:700}
-.section-heading{display:flex;justify-content:space-between;align-items:end;margin:14px 0 22px}
+.section-heading{display:flex;justify-content:space-between;align-items: flex-end;margin:14px 0 22px}
 .section-heading h2,.friend-banner h2{font-family:'Playfair Display',serif;font-size:30px;margin:7px 0}
 .text-link{font-size:12px;font-weight:700;color:#986b94}
 .game-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
