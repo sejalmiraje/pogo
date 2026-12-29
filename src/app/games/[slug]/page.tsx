@@ -6,7 +6,9 @@ export const dynamicParams = false;
 
 export function generateStaticParams() {
   return games
-    .filter((game) => game.slug !== "chess")
+   .filter(
+  (game) => game.slug !== "chess" && game.slug !== "ludo"
+)
     .map((game) => ({ slug: game.slug }));
 }
 

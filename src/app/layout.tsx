@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "../components/ludo/LudoBoard.css";
 
 export const metadata: Metadata = {
   title: "POGO — Your happy place to play",
